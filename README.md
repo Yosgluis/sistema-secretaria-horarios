@@ -10,7 +10,7 @@ Sistema web de gestión escolar para la administración académica, control de n
 - **Base de datos:** Esquema completo en `database/init.sql` (tablas, restricciones, vistas/triggers de auditoría y choques de horario).
 - **Autenticación y roles:** OAuth2 Password Flow con JWT (`POST /auth/token`, `GET /auth/datos`) y control de acceso por `rol_id` (`1`, `2`, `3`).
 - **Módulos API:** Autenticación, Materias, Inscripciones, Notas (promedio y boletín), Aulas, Horarios, Reportes y Healthcheck.
-- **Frontend:** Estructura estática servida con Nginx (`frontend/src/`).
+- **Frontend:** Estructura por definir servida con Nginx (`frontend/src/`).
 
 ---
 
